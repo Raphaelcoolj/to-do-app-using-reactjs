@@ -3,7 +3,7 @@ import React, {useState} from "react";
 
 function ToDoList() {
 
-    const[tasks, setTasks] = useState(['Go-to school', 'Date Nella', 'Eat breakfast']);
+const[tasks, setTasks] = useState(['Go-to school', 'Eat breakfast']);
     const [newTask, setNewTask] = useState("");
 
     function  addTask(){
@@ -52,7 +52,7 @@ function ToDoList() {
             To-Do-List
         </h1>
 
-        <div>
+        <div className="input-wrapper">
             <input type="text"
                     placeholder="Enter a task........"
                     value={newTask}
